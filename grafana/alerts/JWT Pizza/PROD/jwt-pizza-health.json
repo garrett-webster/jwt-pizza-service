@@ -67,7 +67,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     },
     {
       "uid": "jwt-pizza-api-errors",
@@ -133,7 +133,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     },
     {
       "uid": "jwt-pizza-no-orders",
@@ -199,7 +199,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     },
     {
       "uid": "jwt-pizza-factory-latency",
@@ -265,7 +265,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     },
     {
       "uid": "jwt-pizza-service-latency",
@@ -331,7 +331,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     },
     {
       "uid": "jwt-pizza-not-reporting",
@@ -397,7 +397,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     },
     {
       "uid": "jwt-pizza-cpu",
@@ -463,7 +463,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     },
     {
       "uid": "jwt-pizza-memory",
@@ -529,7 +529,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     },
     {
       "uid": "jwt-pizza-chaos-on",
@@ -595,7 +595,7 @@
       "notification_settings": {
         "receiver": "JWT Pizza DevOps Contact"
       },
-      "isPaused": false
+      "isPaused": true
     }
   ]
 }
